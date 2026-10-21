@@ -138,6 +138,18 @@ hl.window_rule({
 	no_shadow = true,
 })
 
+hl.window_rule({
+	name = "qs-settings-window",
+	match = { title = "^qs-settingsapp$" },
+	float = true,
+	center = true,
+	stay_focused = false,
+	border_size = 0,
+	rounding = 0,
+	no_blur = true,
+	no_shadow = true,
+})
+
 -- See https://wiki.hypr.land/Configuring/Layouts/Dwindle-Layout/ for more
 hl.config({
 	dwindle = {
