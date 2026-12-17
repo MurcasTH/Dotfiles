@@ -48,7 +48,7 @@ local function configureMonitors()
 
 		hl.monitor({
 			output = monitor.name,
-			mode = "preferred",
+			mode = "highrr",
 			position = positionString,
 			scale = preferredScale,
 		})
