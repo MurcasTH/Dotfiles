@@ -107,6 +107,16 @@ return {
           organize_imports_on_format = true,
           enable_import_completion = true,
         },
+        pyright = {
+          settings = {
+            python = {
+              analysis = {
+                autoSearchPaths = true,
+                extraPaths = { vim.fn.getcwd() },
+              },
+            },
+          },
+        },
       },
 
       setup = {
